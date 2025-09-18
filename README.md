@@ -358,12 +358,5 @@ This project uses the MIT license. See `LICENSE` for details.
 * [ ] `led_on.cpp` compiles locally
 * [ ] `bitbake` target machine set to Raspberry Pi 4
 * [ ] Flash image to SD and test wiring
-
 ---
-
-If you want, I can also:
-
-* Produce a version of `led_on` that blinks the LED on boot for visual confirmation.
-* Create a `libgpiod`-based sample if your kernel lacks sysfs GPIO.
-* Add a small wiring SVG or PNG and attach it to this repo.
 
